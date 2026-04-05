@@ -38,5 +38,6 @@ public class LoginPage extends BasePage {
     public LoginPage submitButton(){
         clickButton(submitButton);
         return this;
+        //testing
     }
 }
